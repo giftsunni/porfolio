@@ -1,13 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Gift Sunday Abeng — Full Stack Developer | IBM & Luzoma Micro Systems Certified</title>
-    <meta name="title" content="Gift Sunday Abeng — Full Stack Developer | IBM & Luzoma Certified">
+    <title>Gift Sunday Abeng — Full-Stack & Mobile Developer | IBM Certified</title>
+    <meta name="title" content="Gift Sunday Abeng — Full-Stack Web Developer | IBM Certified">
     <meta name="description"
-        content="Gift Sunday Abeng is an IBM Certified Full Stack Developer based in Port Harcourt, Nigeria. Also certified with Luzoma Micro Systems. He builds live production systems including marketplaces, recruitment portals, and institutional websites.">
+        content="Gift Sunday Abeng is an IBM Certified Full-Stack Web Developer in Port Harcourt, Nigeria. He builds and ships marketplaces, recruitment portals, document platforms and institutional websites serving 5,000+ monthly users.">
     <meta name="keywords"
-        content="Full Stack Developer, Port Harcourt, Nigeria, IBM Certified, Luzoma Micro Systems Certified, Web Developer, PHP, React, MySQL, JavaScript, Gift Sunday Abeng">
+        content="Full-Stack Web Developer, Mobile Developer, Port Harcourt, Nigeria, IBM Certified, Luzoma Micro Systems Certified, Web Developer, PHP, React, Node.js, PostgreSQL, MySQL, JavaScript, Gift Sunday Abeng">
+    <meta name="theme-color" content="#0f1420">
     <meta name="robots" content="index, follow">
     <meta name="language" content="English">
     <meta name="author" content="Gift Sunday Abeng">
@@ -15,19 +18,20 @@
 
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://gift-dev.netlify.app/">
-    <meta property="og:title" content="Gift Sunday Abeng — Full Stack Developer | IBM & Luzoma Certified">
+    <meta property="og:title" content="Gift Sunday Abeng — Full-Stack Web Developer | IBM Certified">
     <meta property="og:description"
-        content="Gift Sunday Abeng is an IBM Certified Full Stack Developer, also certified with Luzoma Micro Systems. He builds live production systems including marketplaces, recruitment portals, and institutional websites.">
+        content="IBM Certified Full-Stack Web Developer building marketplaces, recruitment portals, document platforms and institutional websites.">
     <meta property="og:image" content="gift.png">
-
+    
     <meta property="twitter:card" content="summary_large_image">
     <meta property="twitter:url" content="https://gift-dev.netlify.app/">
-    <meta property="twitter:title" content="Gift Sunday Abeng — Full Stack Developer | IBM & Luzoma Certified">
+    <meta property="twitter:title" content="Gift Sunday Abeng — Full-Stack Web Developer | IBM Certified">
     <meta property="twitter:description"
-        content="Gift Sunday Abeng is an IBM Certified Full Stack Developer, also certified with Luzoma Micro Systems. He builds live production systems including marketplaces, recruitment portals, and institutional websites.">
+        content="IBM Certified Full-Stack Web Developer building marketplaces, recruitment portals, document platforms and institutional websites.">
     <meta property="twitter:image" content="gift.png">
 </head>
 <style>
+
     @import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
 
     :root {
@@ -978,41 +982,157 @@
         font-size: 12px;
         color: var(--muted-2);
     }
-</style>
 
+    /* ======================= ENHANCEMENTS ======================= */
+    body { font-size: 16px; }
+    :focus-visible { outline: 2px solid var(--live); outline-offset: 3px; border-radius: 4px; }
+    .skip { position: absolute; left: -999px; top: 8px; background: var(--live); color: var(--ink); padding: 8px 14px; border-radius: 6px; z-index: 100; font-weight: 600; }
+    .skip:focus { left: 8px; }
+
+    /* scroll progress */
+    .progress-bar { position: fixed; top: 0; left: 0; height: 3px; width: 0; background: var(--live); z-index: 80; box-shadow: 0 0 12px var(--live-dim); }
+
+    /* nav: active link + mobile menu */
+    nav a.active { color: var(--live); }
+    .nav-links a { position: relative; padding: 4px 0; }
+    .nav-links a::after { content: ""; position: absolute; left: 0; bottom: -2px; height: 1px; width: 0; background: var(--live); transition: width .25s ease; }
+    .nav-links a:hover::after, .nav-links a.active::after { width: 100%; }
+    .menu-btn { display: none; background: none; border: 1px solid var(--line-2); color: var(--paper); width: 40px; height: 40px; border-radius: 8px; cursor: pointer; font-size: 18px; }
+    .topbar { transition: padding .25s ease, background .25s ease; }
+    .topbar.shrink { padding-top: 12px; padding-bottom: 12px; background: oklch(0.19 0.03 264.45 / 96%); }
+    .mobile-menu { display: none; position: fixed; inset: 64px 0 auto 0; z-index: 49; background: oklch(0.19 0.03 264.45 / 98%); backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); padding: 10px 6vw 22px; flex-direction: column; }
+    .mobile-menu.open { display: flex; }
+    .mobile-menu a { padding: 14px 0; border-bottom: 1px solid var(--line); color: var(--paper); font-size: 15px; }
+    @media (max-width:820px) { .menu-btn { display: inline-flex; align-items: center; justify-content: center; } .status-chip { display: none; } }
+
+    /* hero polish */
+    .hero { overflow: hidden; }
+    .hero::before { content: ""; position: absolute; width: 520px; height: 520px; right: -140px; top: -120px; background: radial-gradient(circle, var(--live-dim), transparent 65%); pointer-events: none; }
+    .role-line { display: flex; flex-wrap: wrap; gap: 8px; margin: -6px 0 24px; }
+    .role-line span { font-size: 12px; padding: 5px 12px; border: 1px solid var(--line-2); border-radius: 100px; color: var(--muted); }
+    .role-line span:first-child { color: var(--live); border-color: var(--live-dim); background: var(--live-dim); }
+    .contact-mini { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 22px; font-size: 13px; color: var(--muted-2); }
+    .contact-mini a:hover { color: var(--live); }
+    .code-panel { transition: transform .35s ease, box-shadow .35s ease; }
+    .code-panel:hover { transform: translateY(-4px); }
+    .btn { will-change: transform; }
+    .btn:hover { transform: translateY(-2px); }
+    .btn.primary:hover { box-shadow: 0 10px 26px -8px var(--live); }
+
+    /* stat strip */
+    .stat b { font-variant-numeric: tabular-nums; }
+    .stat { transition: background .25s ease; }
+    .stat:hover { background: var(--surface); }
+
+    /* section headings accent */
+    h2.section-title::after { content: ""; display: block; width: 42px; height: 3px; background: var(--live); border-radius: 3px; margin-top: 14px; }
+    #contact h2::after { display: none; }
+    section[id] { scroll-margin-top: 70px; }
+
+    /* about summary */
+    .impact-list { list-style: none; padding: 0; margin: 22px 0 0; display: grid; gap: 10px; }
+    .impact-list li { display: flex; gap: 12px; font-size: 14px; color: var(--muted); align-items: flex-start; }
+    .impact-list li::before { content: "▸"; color: var(--live); }
+    .impact-list b { color: var(--paper); font-weight: 600; }
+
+    /* skills */
+    .skill-pill { transition: border-color .2s ease, color .2s ease, transform .2s ease; }
+    .skill-pill:hover { border-color: var(--live); color: var(--live); transform: translateY(-2px); }
+    .skill-group { transition: background .25s ease; }
+    .skill-group:hover { background: var(--surface-2); }
+
+    /* project filters + cards */
+    .filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 22px; }
+    .filter { font-family: inherit; font-size: 12.5px; padding: 8px 16px; border-radius: 100px; border: 1px solid var(--line-2); background: transparent; color: var(--muted); cursor: pointer; transition: all .2s ease; }
+    .filter:hover { color: var(--paper); border-color: var(--muted-2); }
+    .filter.on { background: var(--live); color: var(--ink); border-color: var(--live); font-weight: 600; }
+    .p-card { position: relative; }
+    .p-card::before { content: ""; position: absolute; left: 0; top: 0; height: 2px; width: 0; background: var(--live); transition: width .35s ease; }
+    .p-card:hover::before { width: 100%; }
+    .p-card.hide { display: none; }
+    .p-impact { font-size: 12.5px; color: var(--live); background: var(--live-dim); padding: 8px 12px; border-radius: 8px; line-height: 1.5; }
+    .p-status.dev { color: oklch(0.78 0.1 70); }
+    .p-status.dev .dot { background: oklch(0.78 0.1 70); }
+    .p-visit::after { content: ""; }
+    .p-visit { transition: color .2s ease, gap .2s ease; }
+    .p-visit:hover { gap: 10px; }
+
+    /* timeline with rail */
+    .timeline { position: relative; max-width: 860px; }
+    .timeline::before { content: ""; position: absolute; left: 170px; top: 8px; bottom: 8px; width: 1px; background: var(--line-2); }
+    .t-row { grid-template-columns: 150px 1fr; position: relative; }
+    .t-row::before { content: ""; position: absolute; left: 165px; top: 34px; width: 11px; height: 11px; border-radius: 50%; background: var(--ink); border: 2px solid var(--live); }
+    .t-row.current::before { background: var(--live); box-shadow: 0 0 0 5px var(--live-dim); }
+    .t-row > div:last-child { padding-left: 34px; }
+    .t-badge { display: inline-block; font-size: 10.5px; letter-spacing: .06em; text-transform: uppercase; color: var(--live); border: 1px solid var(--live-dim); background: var(--live-dim); padding: 3px 9px; border-radius: 100px; margin-left: 10px; vertical-align: middle; }
+    .t-list li b { color: var(--paper); font-weight: 600; }
+    @media (max-width:560px) { .timeline::before, .t-row::before { display: none; } .t-row > div:last-child { padding-left: 0; } }
+
+    /* education + certs */
+    .edu-card { transition: background .25s ease; }
+    .edu-card:hover { background: var(--surface-2); }
+
+    /* contact */
+    .contact-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); max-width: 860px; margin: 0 auto 36px; text-align: left; }
+    .contact-cards a { background: var(--surface); padding: 20px 22px; display: block; transition: background .2s ease; }
+    .contact-cards a:hover { background: var(--surface-2); }
+    .contact-cards small { display: block; font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--live); margin-bottom: 6px; }
+    .contact-cards span { font-size: 14px; word-break: break-word; }
+
+    /* back to top */
+    .to-top { position: fixed; right: 22px; bottom: 22px; width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--line-2); background: var(--surface); color: var(--live); cursor: pointer; opacity: 0; pointer-events: none; transform: translateY(10px); transition: all .25s ease; z-index: 60; font-size: 16px; }
+    .to-top.show { opacity: 1; pointer-events: auto; transform: none; }
+    .to-top:hover { background: var(--live); color: var(--ink); }
+
+    /* grid fill: no empty grey cells */
+    @media (min-width: 1000px) { .skills-grid { grid-template-columns: repeat(3, 1fr); } .project-grid { grid-template-columns: repeat(3, 1fr); } .p-card.more { grid-column: span 2; } }
+    @media (min-width: 640px) and (max-width: 999px) { .project-grid { grid-template-columns: repeat(2, 1fr); } .p-card.more { grid-column: span 1; } }
+    @media (min-width: 900px) { .contact-cards { grid-template-columns: repeat(4, 1fr); max-width: 1040px; } }
+    @media print { .topbar, .progress-bar, .to-top, .mobile-menu { display: none !important; } .reveal, .reveal-stagger > * { opacity: 1 !important; transform: none !important; } }
+</style>
 <body>
-    <div class="topbar">
-        <div class="logo">Gift<span>.</span>dev</div>
-        <div class="nav-links">
-            <a href="#work">Work</a>
+    <a class="skip" href="#main">Skip to content</a>
+    <div class="progress-bar" id="progress"></div>
+
+    <div class="topbar" id="topbar">
+        <div class="logo"><a href="#top">Gift<span>.</span>dev</a></div>
+        <nav class="nav-links" aria-label="Main">
+            <a href="#about">About</a>
             <a href="#skills">Skills</a>
-            <a href="#services">Services</a>
+            <a href="#work">Work</a>
             <a href="#experience">Experience</a>
             <a href="#education">Education</a>
             <a href="#contact">Contact</a>
-        </div>
-        <div class="status-chip"><span class="dot"></span> <b>7</b>&nbsp;systems live</div>
+        </nav>
+        <div class="status-chip"><span class="dot"></span> <b>10+</b>&nbsp;systems live</div>
+        <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#work">Work</a>
+        <a href="#experience">Experience</a><a href="#education">Education</a><a href="#contact">Contact</a>
     </div>
 
-    <header class="hero">
+    <header class="hero" id="top">
         <div class="hero-grid">
             <div>
-                <div class="eyebrow">Full Stack Developer — Port Harcourt, NG</div>
+                <div class="eyebrow">Port Harcourt, Rivers State, Nigeria</div>
                 <h1 class="headline">I build products that stay <em>online</em>.</h1>
+                <div class="role-line"><span>Full-Stack Web Developer</span><span>Mobile Developer</span><span>IBM Certified</span></div>
                 <p class="lede">
-                    I'm Gift Sunday Abeng, an IBM Certified Full Stack Developer. I design and ship
-                    web platforms — marketplaces, recruitment systems, and institutional websites —
-                    that real businesses depend on every day, from schema to deployment.
+                    I'm Gift Sunday Abeng. I design, build and deploy scalable web applications with React, Node.js,
+                    PHP, PostgreSQL and MySQL: secure authentication, REST APIs and fast, responsive interfaces for
+                    businesses that depend on them every day.
                 </p>
                 <div class="hero-ctas">
                     <a class="btn primary pulse-cta" href="#contact">Hire me →</a>
                     <a class="btn ghost" href="Gift_Sunday_Abeng_CV_01.pdf" target="_blank" rel="noopener">Download CV</a>
+                    <a class="btn ghost" href="#work">View my work</a>
                 </div>
                 <div class="social-row">
-                    <a href="https://github.com/giftsunni" target="_blank" rel="noopener" title="GitHub">GH</a>
-                    <a href="https://www.linkedin.com/in/gift-sunday-abeng-0a3180322" target="_blank" rel="noopener"
-                        title="LinkedIn">in</a>
-                    <a href="mailto:sundaygift34@gmail.com" title="Email">@</a>
+                    <a href="https://github.com/giftsunni" target="_blank" rel="noopener" title="GitHub" aria-label="GitHub">GH</a>
+                    <a href="https://www.linkedin.com/in/gift-sunday-abeng-0a3180322" target="_blank" rel="noopener" title="LinkedIn" aria-label="LinkedIn">in</a>
+                    <a href="mailto:sundaygift34@gmail.com" title="Email" aria-label="Email">@</a>
+                    <a href="tel:+2349167802336" title="Call" aria-label="Call">☎</a>
                 </div>
             </div>
 
@@ -1024,14 +1144,12 @@
                 <div class="code-body mono">
                     {<br>
                     &nbsp;&nbsp;<span class="k">"developer"</span>: <span class="s">"Gift Sunday Abeng"</span>,<br>
-                    &nbsp;&nbsp;<span class="k">"role"</span>: <span class="s">"Full Stack Developer"</span>,<br>
+                    &nbsp;&nbsp;<span class="k">"role"</span>: <span class="s">"Full-Stack Web Developer"</span>,<br>
                     &nbsp;&nbsp;<span class="k">"location"</span>: <span class="s">"Port Harcourt, NG"</span>,<br>
-                    &nbsp;&nbsp;<span class="k">"education"</span>: <span class="s">"B.Sc CS — RSU (in
-                        view)"</span>,<br>
-                    &nbsp;&nbsp;<span class="k">"certified"</span>: [<span class="s">"IBM"</span>, <span
-                        class="s">"Luzoma"</span>, <span class="s">"freeCodeCamp"</span>],<br>
-                    &nbsp;&nbsp;<span class="k">"currently_learning"</span>: <span class="s">"Flutter"</span>,<br>
-                    &nbsp;&nbsp;<span class="k">"systems_live"</span>: 7,<br>
+                    &nbsp;&nbsp;<span class="k">"education"</span>: <span class="s">"Computer Science, RSU (in progress)"</span>,<br>
+                    &nbsp;&nbsp;<span class="k">"certified"</span>: [<span class="s">"IBM"</span>, <span class="s">"Luzoma"</span>, <span class="s">"freeCodeCamp"</span>],<br>
+                    &nbsp;&nbsp;<span class="k">"stack"</span>: [<span class="s">"React"</span>, <span class="s">"Node"</span>, <span class="s">"PHP"</span>, <span class="s">"PostgreSQL"</span>, <span class="s">"MySQL"</span>],<br>
+                    &nbsp;&nbsp;<span class="k">"learning"</span>: <span class="s">"Flutter"</span>,<br>
                     &nbsp;&nbsp;<span class="k">"status"</span>: <span class="s">"online"</span><br>
                     }<span class="cursor"></span>
                     <div class="c" style="margin-top:14px;">// 200 OK — response time 12ms</div>
@@ -1040,240 +1158,14 @@
         </div>
     </header>
 
-    <div class="stat-strip reveal-stagger">
-        <div class="stat"><b>5+ yrs</b><span>Hands-on experience</span></div>
-        <div class="stat"><b>7+</b><span>Live production systems</span></div>
-        <div class="stat"><b>IBM</b><span>Certified Full Stack Dev</span></div>
-        <div class="stat"><b>RSU</b><span>B.Sc Computer Science, in view</span></div>
+    <div class="stat-strip reveal-stagger" aria-label="Impact in numbers">
+        <div class="stat"><b data-count="5000" data-suffix="+">0</b><span>Monthly active users served</span></div>
+        <div class="stat"><b data-count="45" data-suffix="%">0</b><span>Faster page loads</span></div>
+        <div class="stat"><b data-count="40" data-suffix="%">0</b><span>Less manual work for clients</span></div>
+        <div class="stat"><b data-count="6">0</b><span>Junior developers mentored</span></div>
     </div>
 
-    <section id="skills" class="reveal">
-        <div class="section-head">
-            <div>
-                <span class="section-tag">Toolkit</span>
-                <h2 class="section-title">Tech stack</h2>
-            </div>
-            <p class="section-note">The languages, frameworks, and tools behind every system I ship.</p>
-        </div>
-        <div class="skills-grid reveal-stagger">
-            <div class="skill-group">
-                <h4>Frontend</h4>
-                <div class="skill-list">
-                    <span class="skill-pill">HTML5</span>
-                    <span class="skill-pill">CSS3</span>
-                    <span class="skill-pill">JavaScript</span>
-                    <span class="skill-pill">React</span>
-                    <span class="skill-pill">jQuery</span>
-                    <span class="skill-pill">Bootstrap</span>
-                </div>
-            </div>
-            <div class="skill-group">
-                <h4>Backend</h4>
-                <div class="skill-list">
-                    <span class="skill-pill">PHP</span>
-                    <span class="skill-pill">Node.js</span>
-                    <span class="skill-pill">Express</span>
-                    <span class="skill-pill">REST APIs</span>
-                </div>
-            </div>
-            <div class="skill-group">
-                <h4>Database</h4>
-                <div class="skill-list">
-                    <span class="skill-pill">MySQL</span>
-                    <span class="skill-pill">Schema Design</span>
-                    <span class="skill-pill">Query Optimization</span>
-                </div>
-            </div>
-            <div class="skill-group">
-                <h4>Tools &amp; Workflow</h4>
-                <div class="skill-list">
-                    <span class="skill-pill">Git &amp; GitHub</span>
-                    <span class="skill-pill">Agile</span>
-                    <span class="skill-pill">Admin Dashboards</span>
-                    <span class="skill-pill">Auth Systems</span>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="work" class="reveal">
-        <div class="section-head">
-            <div>
-                <span class="section-tag">Deployed &amp; in production</span>
-                <h2 class="section-title">Systems I've shipped</h2>
-            </div>
-            <p class="section-note">Live platforms built end-to-end — frontend, backend, and database.</p>
-        </div>
-
-        <div class="project-grid reveal-stagger">
-
-            <article class="p-card">
-                <div class="p-top">
-                    <div class="p-status"><span class="dot"></span> Live</div>
-                    <div class="p-url mono">mutiuhub.com</div>
-                </div>
-                <h3 class="p-name">MutiuHub</h3>
-                <p class="p-desc">A multi-vendor e-commerce marketplace spanning electronics, fashion, health &amp;
-                    beauty, agriculture, vehicles, and property.</p>
-                <ul class="p-features">
-                    <li>Vendor storefronts &amp; onboarding</li>
-                    <li>Category-based product search</li>
-                    <li>Buyer accounts &amp; listings</li>
-                </ul>
-                <div class="p-tags"><span class="tag">Marketplace</span><span class="tag">PHP</span><span
-                        class="tag">MySQL</span></div>
-                <a class="p-visit" href="https://mutiuhub.com/" target="_blank" rel="noopener">Visit site ↗</a>
-            </article>
-
-            <article class="p-card">
-                <div class="p-top">
-                    <div class="p-status"><span class="dot"></span> Live</div>
-                    <div class="p-url mono">sundryjobs.com.ng</div>
-                </div>
-                <h3 class="p-name">Sundry Foods Recruiter Portal</h3>
-                <p class="p-desc">Internal recruitment portal for one of Nigeria's largest restaurant groups, spanning
-                    brands like Kilimanjaro Restaurants and Pizza Jungle.</p>
-                <ul class="p-features">
-                    <li>Job posting &amp; applicant management</li>
-                    <li>Staff hiring workflow</li>
-                    <li>Admin access controls</li>
-                </ul>
-                <div class="p-tags"><span class="tag">HR Tech</span><span class="tag">Bootstrap</span><span
-                        class="tag">MySQL</span></div>
-                <a class="p-visit" href="https://sundryjobs.com.ng/private/index" target="_blank" rel="noopener">Visit
-                    site ↗</a>
-            </article>
-
-            <article class="p-card">
-                <div class="p-top">
-                    <div class="p-status"><span class="dot"></span> Live</div>
-                    <div class="p-url mono">capinta.com.ng</div>
-                </div>
-                <h3 class="p-name">Capinta Consult App</h3>
-                <p class="p-desc">Recruitment and job-consulting web app for a Port Harcourt-based staffing agency,
-                    connecting employers with job seekers.</p>
-                <ul class="p-features">
-                    <li>Candidate applications</li>
-                    <li>Employer job listings</li>
-                    <li>Recruitment workflow</li>
-                </ul>
-                <div class="p-tags"><span class="tag">Recruitment</span><span class="tag">JavaScript</span><span
-                        class="tag">PHP</span></div>
-                <a class="p-visit" href="https://www.capinta.com.ng/app/" target="_blank" rel="noopener">Visit site
-                    ↗</a>
-            </article>
-
-            <article class="p-card">
-                <div class="p-top">
-                    <div class="p-status"><span class="dot"></span> Live</div>
-                    <div class="p-url mono">trot.com.ng</div>
-                </div>
-                <h3 class="p-name">Trot</h3>
-                <p class="p-desc">Platform connecting job seekers with employers, and everyday users with local repair
-                    technicians.</p>
-                <ul class="p-features">
-                    <li>Job listings &amp; applications</li>
-                    <li>Technician discovery &amp; booking</li>
-                </ul>
-                <div class="p-tags"><span class="tag">Jobs</span><span class="tag">Services</span><span
-                        class="tag">jQuery</span></div>
-                <a class="p-visit" href="http://trot.com.ng/" target="_blank" rel="noopener">Visit site ↗</a>
-            </article>
-
-            <article class="p-card">
-                <div class="p-top">
-                    <div class="p-status"><span class="dot"></span> Live</div>
-                    <div class="p-url mono">allnationsimt.edu.ng</div>
-                </div>
-                <h3 class="p-name">All Nations Institute of Marine &amp; Technology</h3>
-                <p class="p-desc">Admissions and information site for a maritime training institute in Delta State,
-                    covering Nautical Science and Computer Science programs.</p>
-                <ul class="p-features">
-                    <li>Programme &amp; admissions info</li>
-                    <li>Responsive institutional layout</li>
-                </ul>
-                <div class="p-tags"><span class="tag">Education</span><span class="tag">CMS</span><span
-                        class="tag">Responsive</span></div>
-                <a class="p-visit" href="https://allnationsimt.edu.ng/" target="_blank" rel="noopener">Visit site ↗</a>
-            </article>
-
-            <article class="p-card">
-                <div class="p-top">
-                    <div class="p-status"><span class="dot"></span> Live</div>
-                    <div class="p-url mono">gojehotaschools.com</div>
-                </div>
-                <h3 class="p-name">Gojehota International Schools</h3>
-                <p class="p-desc">Website for a private Christian secondary school in Port Harcourt running two
-                    campuses, built for parent-facing admissions.</p>
-                <ul class="p-features">
-                    <li>Academics &amp; facilities showcase</li>
-                    <li>Online admissions process</li>
-                </ul>
-                <div class="p-tags"><span class="tag">Education</span><span class="tag">Bootstrap</span></div>
-                <a class="p-visit" href="https://gojehotaschools.com/" target="_blank" rel="noopener">Visit site ↗</a>
-            </article>
-
-            <article class="p-card">
-                <div class="p-top">
-                    <div class="p-status"><span class="dot"></span> Live</div>
-                    <div class="p-url mono">dollarconstructiongroup.com</div>
-                </div>
-                <h3 class="p-name">Dollar Construction Group</h3>
-                <p class="p-desc">Corporate website for a Nigerian construction and civil engineering firm delivering
-                    residential, commercial and infrastructure projects.</p>
-                <ul class="p-features">
-                    <li>Project &amp; service presentation</li>
-                    <li>Client enquiry handling</li>
-                </ul>
-                <div class="p-tags"><span class="tag">Corporate</span><span class="tag">JavaScript</span></div>
-                <a class="p-visit" href="https://dollarconstructiongroup.com/" target="_blank" rel="noopener">Visit site
-                    ↗</a>
-            </article>
-
-            <article class="p-card more">
-                <div class="plus">+</div>
-                <p class="p-desc">More systems currently in development — this dashboard grows with every project
-                    shipped.</p>
-            </article>
-
-        </div>
-    </section>
-
-    <section id="services" class="reveal">
-        <div class="section-head">
-            <div>
-                <span class="section-tag">What I offer</span>
-                <h2 class="section-title">Services</h2>
-            </div>
-        </div>
-        <div class="service-grid reveal-stagger">
-            <div class="svc-card">
-                <span class="svc-num mono">01</span>
-                <h4>Web Development</h4>
-                <p>Responsive, SEO-ready websites with custom CMS or e-commerce integration, built for speed and
-                    security.</p>
-            </div>
-            <div class="svc-card">
-                <span class="svc-num mono">02</span>
-                <h4>Full Stack Web Applications</h4>
-                <p>End-to-end platforms combining a PHP/Node backend with a React or jQuery frontend — marketplaces,
-                    portals, dashboards.</p>
-            </div>
-            <div class="svc-card">
-                <span class="svc-num mono">03</span>
-                <h4>Database &amp; Backend Systems</h4>
-                <p>MySQL schema design, REST APIs, secure authentication, and admin dashboards that scale with real
-                    traffic.</p>
-            </div>
-            <div class="svc-card">
-                <span class="svc-num mono">04</span>
-                <h4>IT Consulting &amp; Maintenance</h4>
-                <p>Ongoing technical support, performance optimisation, and strategic guidance for platforms already in
-                    production.</p>
-            </div>
-        </div>
-    </section>
-
+    <main id="main">
     <section id="about" class="reveal">
         <div class="code-panel" style="align-self:start;">
             <div class="code-head">
@@ -1285,118 +1177,318 @@
                 &gt; <span class="k">currently_learning</span>: <span class="s">"Flutter"</span><br>
                 &gt; <span class="k">goal</span>: <span class="s">"cross-platform mobile apps"</span><br>
                 &gt; <span class="k">progress</span>:
-                <div class="progress-track">
-                    <div class="progress-fill"></div>
-                </div>
+                <div class="progress-track"><div class="progress-fill"></div></div>
                 <div class="c" style="margin-top:14px;">// building toward mobile — one commit at a time</div>
             </div>
         </div>
         <div class="about-text">
             <span class="section-tag">About</span>
-            <h2 class="section-title" style="margin-bottom:20px;">Software Development Engineer</h2>
-            <p>I'm a Software Development Engineer at Luzoma Microsystems, where I design and build
-                full-stack web platforms for real businesses — marketplaces, recruitment systems,
-                institutional websites, and internal tools. I'm currently studying for my B.Sc. in
-                Computer Science at River State University, and expanding into mobile development
-                with Flutter.</p>
-            <p>I care about shipping things that actually stay live: clean code, secure
-                authentication, responsive interfaces, and systems that are easy to maintain long
-                after launch.</p>
+            <h2 class="section-title" style="margin-bottom:20px;">Full-stack developer who ships</h2>
+            <p>I design, build and deploy scalable web applications with modern tools, with secure authentication,
+                RESTful APIs and responsive interfaces that improve performance, cut manual operations and keep users
+                happy. I lead cross-functional teams, mentor junior developers and turn business needs into efficient
+                technical solutions.</p>
+            <ul class="impact-list">
+                <li><span><b>35% fewer booking errors</b> and <b>50% faster hiring</b> processes for clients</span></li>
+                <li><span><b>30% better responsiveness</b> on applications serving 5,000+ monthly users</span></li>
+                <li><span><b>95% client approval</b> across a solar rental platform and a recruiter tool delivered on deadline</span></li>
+            </ul>
+            <div class="cert-strip">
+                <div class="badge">IBM</div>
+                <div><b>IBM Full Stack Software Developer</b><span>Certified 2025 · plus Luzoma Microsystems and freeCodeCamp</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="reveal">
+        <div class="section-head">
+            <div><span class="section-tag">Toolkit</span><h2 class="section-title">Tech stack</h2></div>
+            <p class="section-note">The languages, frameworks and tools behind every system I ship.</p>
+        </div>
+        <div class="skills-grid reveal-stagger">
+            <div class="skill-group"><h4>Frontend</h4><div class="skill-list">
+                <span class="skill-pill">HTML5</span><span class="skill-pill">CSS3</span><span class="skill-pill">Tailwind CSS</span><span class="skill-pill">Bootstrap</span><span class="skill-pill">JavaScript</span><span class="skill-pill">React.js</span></div></div>
+            <div class="skill-group"><h4>Backend</h4><div class="skill-list">
+                <span class="skill-pill">PHP</span><span class="skill-pill">Node.js</span><span class="skill-pill">Express.js</span><span class="skill-pill">REST APIs</span></div></div>
+            <div class="skill-group"><h4>Database</h4><div class="skill-list">
+                <span class="skill-pill">MySQL</span><span class="skill-pill">PostgreSQL</span><span class="skill-pill">MongoDB</span></div></div>
+            <div class="skill-group"><h4>Testing</h4><div class="skill-list">
+                <span class="skill-pill">System Testing</span><span class="skill-pill">Debugging</span><span class="skill-pill">Refactoring</span><span class="skill-pill">Performance Optimization</span></div></div>
+            <div class="skill-group"><h4>DevOps &amp; Deployment</h4><div class="skill-list">
+                <span class="skill-pill">IBM Cloud</span><span class="skill-pill">Git</span><span class="skill-pill">GitHub</span><span class="skill-pill">Version Control</span></div></div>
+            <div class="skill-group"><h4>Soft skills</h4><div class="skill-list">
+                <span class="skill-pill">Team Leadership</span><span class="skill-pill">Mentorship</span><span class="skill-pill">Cross-Functional Collaboration</span><span class="skill-pill">Problem Solving</span><span class="skill-pill">Documentation</span><span class="skill-pill">Process Optimization</span></div></div>
+        </div>
+    </section>
+
+    <section id="work" class="reveal">
+        <div class="section-head">
+            <div><span class="section-tag">Deployed &amp; in production</span><h2 class="section-title">Systems I've shipped</h2></div>
+            <p class="section-note">Live platforms built end-to-end: frontend, backend and database.</p>
+        </div>
+
+        <div class="filters" role="tablist" aria-label="Filter projects">
+            <button class="filter on" data-f="all">All</button>
+            <button class="filter" data-f="platform">Platforms</button>
+            <button class="filter" data-f="recruit">Recruitment</button>
+            <button class="filter" data-f="edu">Education</button>
+            <button class="filter" data-f="corp">Corporate &amp; Church</button>
+        </div>
+
+        <div class="project-grid" id="projects">
+
+            <article class="p-card" data-cat="platform">
+                <div class="p-top"><div class="p-status"><span class="dot"></span> Live</div><div class="p-url mono">mutiuhub.com</div></div>
+                <h3 class="p-name">MutiuHub</h3>
+                <p class="p-desc">Multi-vendor marketplace covering electronics, fashion, health &amp; beauty, agriculture, vehicles and property listings.</p>
+                <ul class="p-features"><li>Vendor storefronts &amp; onboarding</li><li>Category-based product search</li><li>Buyer accounts &amp; listings</li></ul>
+                <div class="p-tags"><span class="tag">Marketplace</span><span class="tag">PHP</span><span class="tag">MySQL</span></div>
+                <a class="p-visit" href="https://mutiuhub.com/" target="_blank" rel="noopener">Visit site ↗</a>
+            </article>
+
+            <article class="p-card" data-cat="recruit">
+                <div class="p-top"><div class="p-status"><span class="dot"></span> Live</div><div class="p-url mono">sundryjobs.com.ng</div></div>
+                <h3 class="p-name">Sundry Foods Recruiter Portal</h3>
+                <p class="p-desc">Internal recruitment portal for one of Nigeria's largest restaurant groups, supporting brands such as Kilimanjaro Restaurants and Pizza Jungle.</p>
+                <ul class="p-features"><li>Job posting &amp; applicant management</li><li>Staff hiring workflow</li><li>Role-based admin access controls</li></ul>
+                <div class="p-tags"><span class="tag">HR Tech</span><span class="tag">PHP</span><span class="tag">Bootstrap</span><span class="tag">MySQL</span></div>
+                <a class="p-visit" href="https://sundryjobs.com.ng/private/index" target="_blank" rel="noopener">Visit site ↗</a>
+            </article>
+
+            <article class="p-card" data-cat="platform">
+                <div class="p-top"><div class="p-status"><span class="dot"></span> Live</div><div class="p-url mono">doctrackers.com</div></div>
+                <h3 class="p-name">DocTracker</h3>
+                <p class="p-desc">Secure document management platform for uploading, organising and tracking business documents.</p>
+                <ul class="p-features"><li>Expiry monitoring</li><li>Automated email notifications</li><li>Company profiles</li></ul>
+                <div class="p-tags"><span class="tag">Document Management</span><span class="tag">PHP</span><span class="tag">MySQL</span></div>
+                <a class="p-visit" href="https://doctrackers.com/" target="_blank" rel="noopener">Visit site ↗</a>
+            </article>
+
+            <article class="p-card" data-cat="recruit">
+                <div class="p-top"><div class="p-status"><span class="dot"></span> Live</div><div class="p-url mono">capinta.com.ng</div></div>
+                <h3 class="p-name">Capinta Consult App</h3>
+                <p class="p-desc">Recruitment and job-consulting web app for a Port Harcourt staffing agency, connecting employers with job seekers.</p>
+                <ul class="p-features"><li>Candidate applications</li><li>Employer job listings</li><li>Recruitment workflow</li></ul>
+                <div class="p-tags"><span class="tag">Recruitment</span><span class="tag">JavaScript</span><span class="tag">PHP</span></div>
+                <a class="p-visit" href="https://www.capinta.com.ng/app/" target="_blank" rel="noopener">Visit site ↗</a>
+            </article>
+
+            <article class="p-card" data-cat="recruit platform">
+                <div class="p-top"><div class="p-status"><span class="dot"></span> Live</div><div class="p-url mono">trot.com.ng</div></div>
+                <h3 class="p-name">Trot</h3>
+                <p class="p-desc">Jobs and services platform connecting job seekers with employers, and everyday users with local repair technicians.</p>
+                <ul class="p-features"><li>Job listings &amp; applications</li><li>Technician discovery &amp; booking</li></ul>
+                <div class="p-tags"><span class="tag">Jobs</span><span class="tag">Services</span><span class="tag">jQuery</span></div>
+                <a class="p-visit" href="http://trot.com.ng/" target="_blank" rel="noopener">Visit site ↗</a>
+            </article>
+
+            <article class="p-card" data-cat="edu">
+                <div class="p-top"><div class="p-status"><span class="dot"></span> Live</div><div class="p-url mono">allnationsimt.edu.ng</div></div>
+                <h3 class="p-name">All Nations Institute of Marine &amp; Technology</h3>
+                <p class="p-desc">Admissions and information site for a maritime training institute in Delta State, covering Nautical Science and Computer Science programmes.</p>
+                <ul class="p-features"><li>Programme &amp; admissions info</li><li>Responsive institutional layout</li></ul>
+                <div class="p-tags"><span class="tag">Education</span><span class="tag">CMS</span><span class="tag">Responsive</span></div>
+                <a class="p-visit" href="https://allnationsimt.edu.ng/" target="_blank" rel="noopener">Visit site ↗</a>
+            </article>
+
+            <article class="p-card" data-cat="edu">
+                <div class="p-top"><div class="p-status"><span class="dot"></span> Live</div><div class="p-url mono">gojehotaschools.com</div></div>
+                <h3 class="p-name">Gojehota International Schools</h3>
+                <p class="p-desc">Parent-facing admissions website for a private Christian secondary school in Port Harcourt running two campuses.</p>
+                <ul class="p-features"><li>Academics &amp; facilities showcase</li><li>Online admissions process</li></ul>
+                <div class="p-tags"><span class="tag">Education</span><span class="tag">Bootstrap</span></div>
+                <a class="p-visit" href="https://gojehotaschools.com/" target="_blank" rel="noopener">Visit site ↗</a>
+            </article>
+
+            <article class="p-card" data-cat="corp">
+                <div class="p-top"><div class="p-status"><span class="dot"></span> Live</div><div class="p-url mono">dollarconstructiongroup.com</div></div>
+                <h3 class="p-name">Dollar Construction Group</h3>
+                <p class="p-desc">Responsive, SEO-optimised corporate website for a Nigerian construction and civil engineering firm, with a portfolio showcase built for fast loads on mobile.</p>
+                <div class="p-impact">+45% online inquiries and better local search visibility, driving new project acquisitions.</div>
+                <div class="p-tags"><span class="tag">Corporate</span><span class="tag">Tailwind CSS</span><span class="tag">Bootstrap</span><span class="tag">JavaScript</span></div>
+                <a class="p-visit" href="https://dollarconstructiongroup.com/" target="_blank" rel="noopener">Visit site ↗</a>
+            </article>
+
+            <article class="p-card" data-cat="corp">
+                <div class="p-top"><div class="p-status"><span class="dot"></span> Live</div><div class="p-url mono">tochidan.com</div></div>
+                <h3 class="p-name">Tochidan Company Limited</h3>
+                <p class="p-desc">Corporate website for a company providing environmental, marine, logistics, procurement and industrial support services across energy, oil &amp; gas and infrastructure.</p>
+                <ul class="p-features"><li>Service presentation</li><li>Corporate profile</li></ul>
+                <div class="p-tags"><span class="tag">Corporate</span><span class="tag">Responsive</span></div>
+                <a class="p-visit" href="https://tochidan.com/" target="_blank" rel="noopener">Visit site ↗</a>
+            </article>
+
+            <article class="p-card" data-cat="corp">
+                <div class="p-top"><div class="p-status"><span class="dot"></span> Live</div><div class="p-url mono">Church websites</div></div>
+                <h3 class="p-name">Shepherd's Vine Christian Centre &amp; Abiding Faith Bible Church</h3>
+                <p class="p-desc">Public-facing church websites with secure management of sermons, events, member registration and admin dashboards.</p>
+                <div class="p-impact">+40% community engagement and 60% of manual admin tasks automated.</div>
+                <div class="p-tags"><span class="tag">Church</span><span class="tag">Admin dashboard</span><span class="tag">Registration</span></div>
+            </article>
+
+            <article class="p-card more">
+                <div class="plus">+</div>
+                <p class="p-desc">More systems are in development. This list grows with every project shipped.</p>
+            </article>
         </div>
     </section>
 
     <section id="experience" class="reveal">
         <div class="section-head">
-            <div>
-                <span class="section-tag">Career</span>
-                <h2 class="section-title">Work experience</h2>
-            </div>
+            <div><span class="section-tag">Career</span><h2 class="section-title">Work experience</h2></div>
+            <p class="section-note">From trainee to leading teams, mentoring developers and managing documentation.</p>
         </div>
         <div class="timeline">
-            <div class="t-row reveal">
-
-                <div class="t-when mono">Nov 2024 — Present</div>
+            <div class="t-row reveal current">
+                <div class="t-when mono">Nov 2025 — Present</div>
                 <div>
-                    <h3 class="t-role">Full Stack Web Developer</h3>
-                    <div class="t-org">Luzoma Microsystems Technologies</div>
+                    <h3 class="t-role">Documentation Manager <span class="t-badge">Current</span></h3>
+                    <div class="t-org">Tochidan Company Limited</div>
                     <ul class="t-list">
-                        <li>Built and maintained scalable web applications using HTML, CSS, JavaScript, PHP, and MySQL
-                        </li>
-                        <li>Integrated frontend frameworks like React with backend REST APIs</li>
-                        <li>Collaborated with cross-functional teams to design responsive UIs</li>
-                        <li>Implemented secure authentication systems and admin dashboards</li>
-                        <li>Used Git/GitHub and Agile methodologies for project management</li>
+                        <li>Manage documentation processes so records, reports and official documents are <b>accurate, organised and easy to access</b></li>
+                        <li>Develop standard document templates, filing systems and version-control procedures to improve consistency and reduce errors</li>
+                        <li>Coordinate with team members and department heads to collect, review and update documentation against deadlines</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="t-row reveal">
+                <div class="t-when mono">Jul 2024 — Nov 2025</div>
+                <div>
+                    <h3 class="t-role">Full-Stack Web Developer</h3>
+                    <div class="t-org">Luzoma Microsystems</div>
+                    <ul class="t-list">
+                        <li>Built and deployed full-stack apps with React, Node.js and PostgreSQL: <b>30% better responsiveness</b>, 5,000+ active users monthly</li>
+                        <li>Designed secure admin dashboards, authentication and REST APIs, <b>cutting manual operations by 40%</b></li>
+                        <li>Debugged, refactored and optimised apps, <b>reducing page load times by 45%</b></li>
+                        <li>Led a cross-functional team on a solar rental platform and a recruiter tool, delivered on deadline with <b>95% client approval</b></li>
+                        <li>Mentored and trained <b>6 junior developers</b> and interns on Git, PHP and JavaScript, a 50% improvement in code quality</li>
+                        <li>Worked with designers, product managers and QA to roll out three major client-facing products</li>
+                        <li>Kept project documentation, added system testing and Git workflows, <b>reducing deployment errors by 35%</b></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="t-row reveal">
+                <div class="t-when mono">Sep 2023 — Jun 2024</div>
+                <div>
+                    <h3 class="t-role">Web Development Trainee &amp; Intern</h3>
+                    <div class="t-org">Luzoma Microsystems</div>
+                    <ul class="t-list">
+                        <li>Hands-on web development training (Sep–Nov 2023), then an internship (Jan–Jun 2024)</li>
+                        <li>Retained as a full-time Full-Stack Web Developer</li>
                     </ul>
                 </div>
             </div>
         </div>
     </section>
 
+    <section id="services" class="reveal">
+        <div class="section-head">
+            <div><span class="section-tag">What I offer</span><h2 class="section-title">Services</h2></div>
+        </div>
+        <div class="service-grid reveal-stagger">
+            <div class="svc-card"><span class="svc-num mono">01</span><h4>Web Development</h4><p>Responsive, SEO-ready websites with custom CMS or e-commerce integration, built for speed and security.</p></div>
+            <div class="svc-card"><span class="svc-num mono">02</span><h4>Full-Stack Web Applications</h4><p>End-to-end platforms combining a PHP or Node backend with a React frontend: marketplaces, portals, dashboards.</p></div>
+            <div class="svc-card"><span class="svc-num mono">03</span><h4>Database &amp; Backend Systems</h4><p>MySQL, PostgreSQL and MongoDB design, REST APIs, secure authentication and admin dashboards that scale.</p></div>
+            <div class="svc-card"><span class="svc-num mono">04</span><h4>Maintenance &amp; Consulting</h4><p>Debugging, refactoring, performance optimisation and technical guidance for platforms already in production.</p></div>
+        </div>
+    </section>
+
     <section id="education" class="reveal">
         <div class="section-head">
-            <div>
-                <span class="section-tag">Education &amp; certificates</span>
-                <h2 class="section-title">Education</h2>
-            </div>
+            <div><span class="section-tag">Education &amp; certificates</span><h2 class="section-title">Education</h2></div>
         </div>
         <div class="edu-grid reveal-stagger">
-            <div class="edu-card">
-                <div class="edu-status"><span class="dot"></span> In progress</div>
-                <h4>B.Sc. Computer Science</h4>
-                <div class="org">River State University</div>
-                <div class="when">Currently studying</div>
-            </div>
-            <div class="edu-card">
-                <div class="edu-status" style="color:var(--muted-2); border-color:var(--line-2);">Issued</div>
-                <h4>IBM Full Stack Developer Certificate</h4>
-                <div class="org">IBM · via Coursera</div>
-                <div class="when">2025</div>
-            </div>
-            <div class="edu-card">
-                <div class="edu-status" style="color:var(--muted-2); border-color:var(--line-2);">Issued</div>
-                <h4>Software Development Certification</h4>
-                <div class="org">Luzoma Microsystems · Luzoma Innovation Hub</div>
-                <div class="when">2023</div>
-            </div>
-            <div class="edu-card">
-                <div class="edu-status" style="color:var(--muted-2); border-color:var(--line-2);">Issued</div>
-                <h4>freeCodeCamp Certification</h4>
-                <div class="org">freeCodeCamp</div>
-                <div class="when">2024</div>
-            </div>
+            <div class="edu-card"><div class="edu-status"><span class="dot"></span> In progress</div><h4>Computer Science</h4><div class="org">River State University</div><div class="when">Currently studying</div></div>
+            <div class="edu-card"><div class="edu-status" style="color:var(--muted-2)">Issued</div><h4>IBM Full Stack Software Developer Certificate</h4><div class="org">IBM</div><div class="when">2025</div></div>
+            <div class="edu-card"><div class="edu-status" style="color:var(--muted-2)">Issued</div><h4>freeCodeCamp Certifications</h4><div class="org">freeCodeCamp</div><div class="when">2024</div></div>
+            <div class="edu-card"><div class="edu-status" style="color:var(--muted-2)">Issued</div><h4>Luzoma Microsystems Certificate</h4><div class="org">Luzoma Microsystems</div><div class="when">2023</div></div>
         </div>
     </section>
 
     <section id="contact" class="reveal">
         <span class="section-tag">Get in touch</span>
         <h2>Let's build your next <em>system</em>.</h2>
-        <p>Have a project in mind? I'm open to freelance work, full-time roles, and collaborations.</p>
+        <p>Have a project in mind? I'm open to freelance work, full-time roles and collaborations.</p>
         <div class="avail-tag"><span class="dot"></span> Port Harcourt, Nigeria · Available for remote work</div>
+        <div class="contact-cards">
+            <a href="mailto:sundaygift34@gmail.com"><small>Email</small><span>sundaygift34@gmail.com</span></a>
+            <a href="tel:+2349167802336"><small>Phone</small><span>+234 916 780 2336</span></a>
+            <a href="https://www.linkedin.com/in/gift-sunday-abeng-0a3180322" target="_blank" rel="noopener"><small>LinkedIn</small><span>Gift Sunday Abeng ↗</span></a>
+            <a href="https://github.com/giftsunni" target="_blank" rel="noopener"><small>GitHub</small><span>giftsunni ↗</span></a>
+        </div>
         <div class="contact-ctas">
-            <a class="btn primary" href="mailto:sundaygift34@gmail.com">✉ sundaygift34@gmail.com</a>
-            <a class="btn ghost" href="https://www.linkedin.com/in/gift-sunday-abeng-0a3180322" target="_blank"
-                rel="noopener">Connect on LinkedIn ↗</a>
+            <a class="btn primary" href="mailto:sundaygift34@gmail.com">✉ Send an email</a>
+            <a class="btn ghost" href="Gift_Sunday_Abeng_CV_01.pdf" target="_blank" rel="noopener">Download CV</a>
         </div>
     </section>
+    </main>
 
     <footer>
         <span>© 2026 Gift Sunday Abeng. All rights reserved.</span>
         <span class="mono">Built &amp; maintained by Gift Sunday Abeng</span>
     </footer>
 
+    <button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+
     <script>
+        // scroll reveal
         const io = new IntersectionObserver((entries) => {
             entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('in-view');
-                    io.unobserve(entry.target);
-                }
+                if (entry.isIntersecting) { entry.target.classList.add('in-view'); io.unobserve(entry.target); }
             });
-        }, { threshold: 0.15, rootMargin: '0px 0px -8% 0px' });
-
+        }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
         document.querySelectorAll('.reveal, .reveal-stagger').forEach(el => io.observe(el));
-    </script>
 
+        // count-up numbers
+        const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const co = new IntersectionObserver((es) => es.forEach(e => {
+            if (!e.isIntersecting) return;
+            const el = e.target, end = +el.dataset.count, suf = el.dataset.suffix || '';
+            co.unobserve(el);
+            if (reduce) { el.textContent = end.toLocaleString() + suf; return; }
+            const t0 = performance.now(), dur = 1400;
+            (function tick(t) {
+                const p = Math.min((t - t0) / dur, 1), v = Math.round(end * (1 - Math.pow(1 - p, 3)));
+                el.textContent = v.toLocaleString() + suf;
+                if (p < 1) requestAnimationFrame(tick);
+            })(t0);
+        }), { threshold: .6 });
+        document.querySelectorAll('[data-count]').forEach(el => co.observe(el));
+
+        // progress bar, sticky shrink, back to top
+        const bar = document.getElementById('progress'), topEl = document.getElementById('topbar'), toTop = document.getElementById('toTop');
+        function onScroll() {
+            const h = document.documentElement, max = h.scrollHeight - h.clientHeight;
+            bar.style.width = (max > 0 ? (h.scrollTop / max) * 100 : 0) + '%';
+            topEl.classList.toggle('shrink', h.scrollTop > 40);
+            toTop.classList.toggle('show', h.scrollTop > 700);
+        }
+        addEventListener('scroll', onScroll, { passive: true }); onScroll();
+        toTop.addEventListener('click', () => scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' }));
+
+        // active nav link
+        const links = [...document.querySelectorAll('.nav-links a')];
+        const so = new IntersectionObserver((es) => es.forEach(e => {
+            if (e.isIntersecting) links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id));
+        }), { rootMargin: '-45% 0px -50% 0px' });
+        links.forEach(a => { const s = document.querySelector(a.getAttribute('href')); if (s) so.observe(s); });
+
+        // mobile menu
+        const mb = document.getElementById('menuBtn'), mm = document.getElementById('mobileMenu');
+        mb.addEventListener('click', () => { const o = mm.classList.toggle('open'); mb.setAttribute('aria-expanded', o); mb.textContent = o ? '✕' : '☰'; });
+        mm.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { mm.classList.remove('open'); mb.textContent = '☰'; mb.setAttribute('aria-expanded', false); }));
+
+        // project filters
+        document.querySelectorAll('.filter').forEach(b => b.addEventListener('click', () => {
+            document.querySelectorAll('.filter').forEach(x => x.classList.toggle('on', x === b));
+            const f = b.dataset.f;
+            document.querySelectorAll('#projects .p-card').forEach(c => {
+                const cats = (c.dataset.cat || '').split(' ');
+                c.classList.toggle('hide', f !== 'all' && !(cats.includes(f)) && !c.classList.contains('more'));
+                if (c.classList.contains('more')) c.classList.toggle('hide', f !== 'all');
+            });
+        }));
+    </script>
 </body>
 
 </html>
